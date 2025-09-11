@@ -18,7 +18,7 @@ location / {
 
 ```
 
-![alt]# (https://image.uzhifu.net/images/1757624714328_9782b531899ffc3080203bca9050045b.png)
+![alt](https://image.uzhifu.net/images/1757624714328_9782b531899ffc3080203bca9050045b.png)
 ![alt](https://image.uzhifu.net/images/1757624536908_4b12fe7c87210b0b5ab02021c3d29c5f.png)
 
 # 4.取消path_info
