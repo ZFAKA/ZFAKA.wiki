@@ -36,7 +36,7 @@
 
 ![alt](https://image.uzhifu.net/images/1757636266376_c490ccced0e26065aa35c42f4603fbf6.png)
 
-# 7.安装YAF拓展
+# 7.为PHP安装YAF扩展
 
 在宝塔的软件商店里找到你使用的PHP，进入设置->安装扩展->找到YAF并安装
 
