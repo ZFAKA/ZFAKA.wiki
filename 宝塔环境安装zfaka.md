@@ -68,7 +68,11 @@
 
 ![alt](https://image.uzhifu.net/images/1757668635693_bdc52819090dc9ddabceabff921d3b28.png)
 
-安装完成
+安装完成，请访问网站后台修改管理员账号和密码
+
+默认管理员：demo@demo.com
+
+默认密码：123456
 
 ![alt](https://image.uzhifu.net/images/1757668702208_788378bf6274e03fd2c6fe25f9f074d3.png)
 
