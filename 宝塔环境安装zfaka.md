@@ -56,7 +56,21 @@
 
 # 10.访问网站，进入安装流程
 
-安装过程中要求输入数据库名、数据库账号和密码时可在宝塔面板->数据库内查看
+> 安装过程中要求输入数据库名、数据库账号和密码时可在宝塔面板->数据库内查看
+
+![alt](https://image.uzhifu.net/images/1757668115606_2e4fd394ee63a40182aaf8b23a5528c1.png)
+
+环境检测
+
+![alt](https://image.uzhifu.net/images/1757668591858_b610318c19ed0c7c7176e7b8e8be3a6e.png)
+
+输入数据库配置
+
+![alt](https://image.uzhifu.net/images/1757668635693_bdc52819090dc9ddabceabff921d3b28.png)
+
+安装完成
+
+![alt](https://image.uzhifu.net/images/1757668702208_788378bf6274e03fd2c6fe25f9f074d3.png)
 
 # 11.若网站报错，可以尝试关闭PATH_INFO
 
