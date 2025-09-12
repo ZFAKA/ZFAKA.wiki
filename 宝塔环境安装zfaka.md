@@ -44,9 +44,11 @@
 
 # 8.YAF配置开启命名空间 yaf.use_namespace=1
 
-在宝塔的软件商店里找到你使用的PHP，进入设置->配置文件，拉到底部
+在宝塔的软件商店里找到你使用的PHP，进入设置->配置文件，拉到底部添加一行
 
-![alt](https://image.uzhifu.net/images/1757637100000_454fd5d216364de1eafb3d3cf4887394.png)
+```yaf.use_namespace=1```
+
+![alt](https://image.uzhifu.net/images/1757639021720_45997d6738a35491379fecabbf176e6c.png)
 
 # 9.进入站点conf目录下，将application.ini.new文件名重命名为application.ini
 
