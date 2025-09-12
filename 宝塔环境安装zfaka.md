@@ -9,6 +9,8 @@
 
 # 3.添加网站
 
+宝塔面板->网站->添加站点
+
 ![alt](https://image.uzhifu.net/images/1757635647025_7a82ae846a5add264d5f3035e29861c0.png)
 
 
