@@ -44,7 +44,7 @@
 
 # 8.YAF配置开启命名空间 yaf.use_namespace=1
 
-在宝塔的软件商店里找到你使用的PHP，进入设置->安装扩展->找到YAF并安装
+在宝塔的软件商店里找到你使用的PHP，进入设置->配置文件，拉到底部
 
 ![alt](https://image.uzhifu.net/images/1757637100000_454fd5d216364de1eafb3d3cf4887394.png)
 
