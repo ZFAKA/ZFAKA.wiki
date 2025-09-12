@@ -20,7 +20,7 @@
 
 ![alt](https://image.uzhifu.net/images/1757635941253_a7599d0f0c8692dc95fa6d4fb8abec10.png)
 
-# 5.修改对应的网站目录为public
+# 5.修改运行目录为public
 
 ![alt](https://image.uzhifu.net/images/1757636128576_adc2258cde9c12c07984e239cb759a4b.png)
 
