@@ -13,7 +13,7 @@
 
 > 宝塔面板->网站->添加站点
 
-注意请正确填写域名，或者填写 **ip:端口** 形式的地址，然后数据库选择MySQL
+注意请正确填写域名，或者填写 **ip:端口** 形式的地址，然后**数据库选择MySQL**
 
 <img width="800" alt="377ad2e3bb9446849efa7cbe7449c874" src="https://github.com/user-attachments/assets/d2714551-69d1-40e4-85c1-ef3503c998d5" />
 
