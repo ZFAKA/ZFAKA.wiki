@@ -1,7 +1,7 @@
 # 1.安装宝塔
 > 参考：[https://www.bt.cn/new/download.html](https://www.bt.cn/new/download.html)
 
-选择Linux面板->安装免费版，复制页面内提供的安装代码在服务器中执行
+选择Linux面板->安装免费版，复制页面内提供的安装代码在服务器中执行，安装完成后记住面板的外网ipv4面板地址和账号密码
 
 # 2.访问宝塔面板并安装PHP、MySQL、phpMyAdmin和Nginx
 
