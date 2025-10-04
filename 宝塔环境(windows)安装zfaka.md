@@ -14,7 +14,7 @@ PHP请选择7.2以上的版本，MySQL选择5.x的版本
 
 > 宝塔面板->网站->添加站点
 
-注意请正确填写域名，或者填写 **ip:端口** 形式的地址，然后数据库选择MySQL
+注意请正确填写域名，或者填写 **ip:端口** 形式的地址，然后**数据库选择MySQL**
 
 <img width="800" alt="zfaka-win-install2" src="https://github.com/user-attachments/assets/48c05190-0799-452e-91ba-8abc36f7d1c0" />
 
