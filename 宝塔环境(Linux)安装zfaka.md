@@ -95,4 +95,4 @@
 
 <img width="800" alt="034bbfafbe9149cdb4027374b615eb3f" src="https://github.com/user-attachments/assets/2748ab8d-8ccf-4cf2-b18f-9a0db097cf1f" />
 
-然后重启PHP，再重试
+然后重启PHP和Nginx，再重试
