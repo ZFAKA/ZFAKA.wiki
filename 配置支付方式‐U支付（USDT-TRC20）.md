@@ -52,4 +52,6 @@
 
 ![jc17](https://github.com/user-attachments/assets/75f416cb-f962-4852-9d33-48998d8388af)
 
+进入你的ZFAKA后台里的 **设置中心** → **配置中心**，翻到最后一页，将weburl的值正确设置为你的ZFAKA网站网址  
+
 这样你的ZFAKA就成功对接U支付了，收款将直接到达你的收款钱包地址
